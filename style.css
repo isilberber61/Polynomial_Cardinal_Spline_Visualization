@@ -1,0 +1,65 @@
+body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.container{
+  display:flex;
+  gap:30px;
+  padding:30px;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(12px);
+  border-radius:25px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.panel{
+  width:280px;
+  color:white;
+}
+
+.panel h2{
+  text-align:center;
+  margin-top:0;
+}
+
+.panel input[type=text]{
+  width:60px;
+  margin:4px;
+  padding:6px;
+  border-radius:8px;
+  border:none;
+  outline:none;
+}
+
+.panel button{
+  width:100%;
+  margin-top:10px;
+  padding:10px;
+  border:none;
+  border-radius:12px;
+  background: linear-gradient(135deg,#ff00cc,#3333ff);
+  color:white;
+  font-size:15px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.panel button:hover{
+  transform:scale(1.05);
+}
+
+.canvas-box{
+  background:white;
+  border-radius:20px;
+  padding:15px;
+}
+
+canvas{
+  border-radius:15px;
+}
